@@ -1,0 +1,426 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.zepto-page {
+  font-family: 'Inter', sans-serif;
+  background: #f8f7fc;
+  min-height: 100vh;
+  padding-bottom: 100px;
+}
+
+/* Header */
+
+.zepto-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  padding: 20px 6%;
+  background: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 3px 15px rgba(0,0,0,0.06);
+}
+
+.zepto-logo {
+  font-size: 28px;
+  font-weight: 800;
+  color: #5c218a;
+  white-space: nowrap;
+}
+
+.zepto-logo span {
+  color: #ffca28;
+}
+
+.zepto-location strong {
+  font-size: 13px;
+  color: #29202f;
+}
+
+.zepto-location p {
+  font-size: 12px;
+  color: #888;
+  margin-top: 5px;
+}
+
+.zepto-search {
+  flex: 1;
+  max-width: 500px;
+  padding: 15px;
+  border: 1px solid #e8e2ed;
+  border-radius: 12px;
+  background: #f8f6fa;
+  outline: none;
+  font-size: 13px;
+}
+
+.zepto-search:focus {
+  border-color: #7129a8;
+  background: white;
+}
+
+.zepto-login {
+  border: none;
+  background: transparent;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.zepto-cart {
+  background: #5c218a;
+  color: white;
+  padding: 13px 20px;
+  border-radius: 10px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* Banner */
+
+.zepto-banner {
+  margin: 35px auto;
+  width: 88%;
+  min-height: 260px;
+  border-radius: 20px;
+  padding: 40px 55px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(120deg, #40145e, #7938a5);
+  color: white;
+  overflow: hidden;
+}
+
+.banner-tag {
+  background: #ffca28;
+  color: #38134d;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.banner-content h1 {
+  font-size: 38px;
+  margin: 20px 0 12px;
+}
+
+.banner-content p {
+  font-size: 14px;
+  color: #eee1f8;
+}
+
+.banner-content button {
+  margin-top: 25px;
+  padding: 13px 25px;
+  background: #ffca28;
+  color: #38134d;
+  border: none;
+  border-radius: 9px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.banner-emoji {
+  font-size: 120px;
+}
+
+/* Categories */
+
+.zepto-category-section {
+  width: 88%;
+  margin: 40px auto;
+}
+
+.zepto-category-section h2 {
+  font-size: 23px;
+  margin-bottom: 20px;
+  color: #29202f;
+}
+
+.zepto-categories {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.zepto-categories button {
+  min-width: 110px;
+  padding: 15px;
+  background: white;
+  border: 1px solid #eee6f3;
+  border-radius: 14px;
+  font-size: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.zepto-categories button span {
+  display: block;
+  font-size: 13px;
+  margin-top: 8px;
+  font-weight: 600;
+}
+
+.zepto-categories button:hover,
+.zepto-categories .category-active {
+  background: #f0e5fa;
+  border: 1px solid #7129a8;
+  color: #5c218a;
+  transform: translateY(-4px);
+}
+
+/* Products */
+
+.zepto-products {
+  width: 88%;
+  margin: 45px auto;
+}
+
+.zepto-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.zepto-title h2 {
+  font-size: 25px;
+  color: #29202f;
+}
+
+.zepto-title p {
+  font-size: 13px;
+  color: #888;
+  margin-top: 7px;
+}
+
+.zepto-title span {
+  color: #7129a8;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.zepto-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.zepto-card {
+  background: white;
+  padding: 13px;
+  border-radius: 15px;
+  border: 1px solid #eee9f2;
+  position: relative;
+  transition: 0.3s;
+}
+
+.zepto-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(80,30,110,0.12);
+}
+
+.discount-tag {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: #e9f7ed;
+  color: #16833d;
+  padding: 6px 9px;
+  font-size: 10px;
+  font-weight: 800;
+  border-radius: 5px;
+  z-index: 2;
+}
+
+.zepto-image {
+  height: 170px;
+  background: #f7f5f8;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.zepto-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.3s;
+}
+
+.zepto-card:hover img {
+  transform: scale(1.06);
+}
+
+.zepto-time {
+  font-size: 10px;
+  background: #f4eef8;
+  color: #67268d;
+  display: inline-block;
+  padding: 6px 9px;
+  border-radius: 5px;
+  margin: 12px 0;
+  font-weight: 600;
+}
+
+.zepto-card h3 {
+  font-size: 14px;
+  color: #29202f;
+  min-height: 34px;
+}
+
+.zepto-weight {
+  color: #999;
+  font-size: 12px;
+  margin-top: 7px;
+}
+
+.zepto-price {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 17px;
+}
+
+.zepto-price strong {
+  font-size: 16px;
+  color: #29202f;
+}
+
+.zepto-price del {
+  display: block;
+  color: #aaa;
+  font-size: 11px;
+  margin-top: 4px;
+}
+
+.zepto-add {
+  background: white;
+  border: 1px solid #7129a8;
+  color: #7129a8;
+  padding: 9px 22px;
+  border-radius: 8px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.zepto-add:hover {
+  background: #7129a8;
+  color: white;
+}
+
+.zepto-quantity {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #7129a8;
+  color: white;
+  padding: 7px 10px;
+  border-radius: 8px;
+}
+
+.zepto-quantity button {
+  border: none;
+  background: transparent;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.zepto-empty {
+  text-align: center;
+  padding: 40px;
+  color: #777;
+}
+
+/* Bottom Cart */
+
+.zepto-bottom-cart {
+  position: fixed;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 85%;
+  max-width: 650px;
+  background: #5c218a;
+  color: white;
+  padding: 16px 25px;
+  border-radius: 13px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 200;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+.zepto-bottom-cart p {
+  margin-top: 5px;
+}
+
+.zepto-bottom-cart button {
+  background: #ffca28;
+  color: #38134d;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 8px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+/* Responsive */
+
+@media(max-width: 950px) {
+  .zepto-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .zepto-header {
+    flex-wrap: wrap;
+  }
+
+  .zepto-search {
+    order: 5;
+    max-width: 100%;
+    width: 100%;
+  }
+}
+
+@media(max-width: 600px) {
+  .zepto-banner {
+    width: 94%;
+    padding: 25px;
+  }
+
+  .banner-content h1 {
+    font-size: 25px;
+  }
+
+  .banner-emoji {
+    font-size: 65px;
+  }
+
+  .zepto-products,
+  .zepto-category-section {
+    width: 94%;
+  }
+
+  .zepto-grid {
+    gap: 12px;
+  }
+
+  .zepto-image {
+    height: 125px;
+  }
+
+  .zepto-card {
+    padding: 9px;
+  }
+}
